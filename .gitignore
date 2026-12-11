@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# PyInstaller / Windows Build Outputs
+build/
+dist/
+dist_out/
+My Take Exe/
+
+# Temporary Work Directories
+work_tmp/
+work_tmp2/
+work_tmp3/
+
+# Runtime Database & Logs
+database/*.db
+*.log
+
+# Android Studio / Gradle
+android_student/.gradle/
+android_student/.idea/
+android_student/build/
+android_student/app/build/
+android_student/local.properties
+*.iml
+*.apk
+*.aab
+
+# Office Temp / Lock Files
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+
+# OS & Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
